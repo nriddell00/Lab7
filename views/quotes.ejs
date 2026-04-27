@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>All Quotes</title>
+
+</head>
+
+<body>
+
+    <%- include("partials/nav.ejs") %>
+
+    <h1>All Quotes</h1>
+
+    <% for (let i of quotes) { %>
+
+        <p>
+
+            "<%= i.quote %>"
+
+            <br>
+
+            <strong>Author:</strong> <%= i.firstName %> <%= i.lastName %>
+
+            <br>
+
+            <strong>Category:</strong> <%= i.category %>
+
+            <br>
+
+            <strong>Likes:</strong> <%= i.likes %>
+
+            <br>
+
+            <a href="/updateQuote?quoteId=<%= i.quoteId %>">Update</a>
+
+            |
+
+            <a href="/deleteQuote?quoteId=<%= i.quoteId %>">
+
+               Delete
+
+            </a>
+
+        </p>
+
+    <% } %>
+
+</body>
+
+</html>

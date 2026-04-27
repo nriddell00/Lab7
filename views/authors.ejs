@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>All Authors</title>
+
+</head>
+
+<body>
+
+    <%- include("partials/nav.ejs") %>
+
+    <h1>All Authors</h1>
+
+    <% for (let i of authors) { %>
+
+        <p>
+
+            <strong><%= i.firstName %> <%= i.lastName %></strong>
+
+            - <%= i.profession %>, <%= i.country %>
+
+            <br>
+
+            <a href="/updateAuthor?authorId=<%= i.authorId %>">Update</a>
+
+            |
+
+            <a href="/deleteAuthor?authorId=<%= i.authorId %>">
+
+               Delete
+
+            </a>
+
+        </p>
+
+    <% } %>
+
+</body>
+
+</html>

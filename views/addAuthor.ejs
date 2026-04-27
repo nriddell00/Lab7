@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Add Author</title>
+
+</head>
+
+<body>
+
+    <%- include("partials/nav.ejs") %>
+
+    <h1>Add New Author</h1>
+
+    <form action="/addAuthor" method="POST">
+
+        First Name:
+
+        <input type="text" name="firstName" required><br><br>
+
+        Last Name:
+
+        <input type="text" name="lastName" required><br><br>
+
+        Date of Birth:
+
+        <input type="date" name="dob" required><br><br>
+
+        Date of Death:
+
+        <input type="date" name="dod"><br><br>
+
+        Sex:
+
+        <input type="radio" value="F" name="sex" required> F
+
+        <input type="radio" value="M" name="sex"> M
+
+        <br><br>
+
+        Profession:
+
+        <input type="text" name="profession" required><br><br>
+
+        Country:
+
+        <input type="text" name="country" required><br><br>
+
+        Portrait URL:
+
+        <input type="text" name="portrait" required><br><br>
+
+        Biography:
+
+        <textarea name="bio" required></textarea><br><br>
+
+        <button>Add Author</button>
+
+    </form>
+
+</body>
+
+</html>
