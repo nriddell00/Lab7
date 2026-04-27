@@ -153,6 +153,7 @@ app.get('/deleteAuthor', isAuthenticated, async (req, res) => {
     }
 });
 
+
 app.get('/quotes', isAuthenticated, async (req, res) => {
     let sql = `SELECT q.quoteId, q.quote, q.category, q.likes,
                     a.firstName, a.lastName
